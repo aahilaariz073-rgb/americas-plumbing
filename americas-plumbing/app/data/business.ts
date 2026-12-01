@@ -54,7 +54,12 @@ export const BUSINESS = {
 // empty one. Empty until the real profile URLs are supplied, and the
 // `sameAs` property is omitted entirely while it is empty.
 // ──────────────────────────────────────────────────────────────
+// The main Google Business Profile ("America's Plumbing", 949 number,
+// knowledge-graph id /g/11gltbdkzz). Linked by its stable CID.
+export const GOOGLE_PROFILE_URL = 'https://maps.google.com/?cid=16841167677744916364';
+
 export const SOCIAL_PROFILES: string[] = [
+  GOOGLE_PROFILE_URL,
   'https://www.facebook.com/AmericasPlumbingOC/',
   'https://www.instagram.com/americasplumbing',
   'https://www.youtube.com/channel/UCxIUUZiRxWDaAy-NqVGDVIQ',

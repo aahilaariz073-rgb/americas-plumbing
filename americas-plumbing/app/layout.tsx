@@ -5,6 +5,7 @@ import "./globals.css";
 import ChatBot from "@/app/components/ChatBot";
 import LeadPopup from "@/app/components/LeadPopup";
 import MetaPixel from "@/app/components/MetaPixel";
+import CallTracking from "@/app/components/CallTracking";
 import { GOOGLE_ADS_ID } from "@/app/lib/gtag";
 
 const dmSerif = DM_Serif_Display({
@@ -81,6 +82,7 @@ export default function RootLayout({
       <body className="antialiased overflow-x-hidden">
         {children}
         <MetaPixel />
+        <CallTracking />
         <ChatBot />
         <LeadPopup />
       </body>

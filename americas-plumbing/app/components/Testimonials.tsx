@@ -1,28 +1,15 @@
 import ScrollReveal from './ScrollReveal';
+import { customerReviews, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/app/data/reviews';
+import { GOOGLE_PROFILE_URL } from '@/app/data/business';
 
-const reviews = [
-  {
-    quote: 'Joe came out the same day I called about a slab leak. Diagnosed it fast, gave me a straight price, and fixed it without tearing up half my floor. Incredibly professional.',
-    name: 'Maria T.',
-    location: 'Irvine, CA',
-    accentColor: '#C8202A',
-    bg: '#102a6b',
-  },
-  {
-    quote: 'Burst pipe at midnight — called America\'s Plumbing and they were at my door within the hour. Honest pricing and no drama. This is our plumber for life.',
-    name: 'Robert K.',
-    location: 'Newport Beach, CA',
-    accentColor: '#1A52BE',
-    bg: '#17357f',
-  },
-  {
-    quote: 'Three quotes for my repiping job. America\'s Plumbing was the most transparent and saved me $800. Beautiful work, done in a single day.',
-    name: 'David L.',
-    location: 'Mission Viejo, CA',
-    accentColor: '#C8202A',
-    bg: '#102a6b',
-  },
+const accents = [
+  { accentColor: '#C8202A' },
+  { accentColor: '#1A52BE' },
+  { accentColor: '#C8202A' },
 ];
+
+// First three real Google reviews — see app/data/reviews.ts.
+const reviews = customerReviews.slice(0, 3).map((r, i) => ({ ...r, ...accents[i] }));
 
 export default function Testimonials() {
   return (
@@ -49,7 +36,9 @@ export default function Testimonials() {
           </div>
           <div style={{ display: 'flex', gap: '4px', alignItems: 'center' }}>
             <span style={{ color: '#F5C518', fontSize: '1.1rem', letterSpacing: '2px' }}>★★★★★</span>
-            <span style={{ color: '#9b9eb0', fontSize: '0.8rem', marginLeft: '8px' }}>5.0 on Google</span>
+            <a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener noreferrer" style={{ color: '#5a5e72', fontSize: '0.8rem', marginLeft: '8px', textDecoration: 'underline' }}>
+              {GOOGLE_RATING} on Google · Read all {GOOGLE_REVIEW_COUNT} reviews
+            </a>
           </div>
         </ScrollReveal>
 
@@ -78,7 +67,7 @@ export default function Testimonials() {
               }}>
                 <div>
                   <div style={{ color: '#102a6b', fontWeight: 700, fontSize: '0.9rem' }}>{r.name}</div>
-                  <div style={{ color: '#9b9eb0', fontSize: '0.78rem', marginTop: '3px' }}>{r.location}</div>
+                  <div style={{ color: '#9b9eb0', fontSize: '0.78rem', marginTop: '3px' }}>Google review</div>
                 </div>
                 <span style={{ color: '#F5C518', fontSize: '0.85rem' }}>★★★★★</span>
               </div>

@@ -3,56 +3,27 @@ import Nav from '@/app/components/Nav';
 import Footer from '@/app/components/Footer';
 import PageCTA from '@/app/components/PageCTA';
 import ScrollReveal from '@/app/components/ScrollReveal';
-import { BUSINESS, GOOGLE_REVIEW_URL } from '@/app/data/business';
+import { BUSINESS, GOOGLE_REVIEW_URL, GOOGLE_PROFILE_URL } from '@/app/data/business';
+import { customerReviews, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/app/data/reviews';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/reviews' },
   title: "5-Star Plumber Reviews | San Jacinto & Southern CA",
-  description: "Read 5-star reviews from homeowners across San Jacinto, Hemet, Riverside County & South Orange County. C-36 licensed. Honest work, fair pricing.",
+  description: "Real 5.0-star Google reviews of America's Plumbing in San Jacinto & Hemet. Licensed C-36 plumber, 25+ years of honest work and fair pricing.",
 };
 
-const reviews = [
-  { name: 'Maria T.', location: 'Irvine, CA', quote: 'Joe came out the same day I called about a slab leak. Diagnosed it fast, gave me a straight price, and fixed it without tearing up half my floor. Incredibly professional.' },
-  { name: 'Robert K.', location: 'Newport Beach, CA', quote: "Burst pipe at midnight — called America's Plumbing and they were at my door within the hour. Honest pricing and no drama. This is our plumber for life." },
-  { name: 'David L.', location: 'Mission Viejo, CA', quote: "Three quotes for my repiping job. America's Plumbing was the most transparent and saved me $800. Beautiful work, done in a single day." },
-  { name: 'Angela R.', location: 'Laguna Hills, CA', quote: 'Called about a slow drain and they showed up same-day, on time. The tech walked me through exactly what he was doing and left the area spotless. Will definitely call again.' },
-  { name: 'James W.', location: 'Lake Forest, CA', quote: "Water heater quit on a Saturday morning. Had a new one installed by 2 PM. Fair price, no up-sell, just got it done. Exactly what you want from a plumber." },
-  { name: 'Sandra M.', location: 'Aliso Viejo, CA', quote: "I've used a lot of plumbers over the years. America's Plumbing is the first one I'd actually recommend to a friend. Honest, clean, on time, and priced right." },
-  { name: 'Carlos V.', location: 'Huntington Beach, CA', quote: 'Gas line installation for my outdoor BBQ. Permitted, inspected, done right. Joe knew exactly what the city required and handled everything. Zero stress.' },
-  { name: 'Patricia H.', location: 'Anaheim, CA', quote: 'Leaking toilet had damaged my subfloor. Joe assessed the damage honestly and only billed for what was actually needed. Saved me from paying for repairs I didn\'t need.' },
-  { name: 'Michael T.', location: 'San Clemente, CA', quote: "Whole-home repipe finished ahead of schedule and under budget. The crew was respectful of our home and patched every wall opening. Outstanding job." },
-];
+// Real Google reviews only — see app/data/reviews.ts.
+const reviews = customerReviews;
 
 const breadcrumb = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.americasplumbing.com' }, { '@type': 'ListItem', position: 2, name: 'Reviews', item: 'https://www.americasplumbing.com/reviews' }] };
 
-// Built directly from the `reviews` array above (the same data the page
-// visibly renders) so the schema can never drift from what's on screen —
-// reviewCount always equals the real number of testimonials shown.
-const reviewSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
-  '@id': BUSINESS.id,
-  name: BUSINESS.name,
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '5.0',
-    reviewCount: String(reviews.length),
-    bestRating: '5',
-    worstRating: '1',
-  },
-  review: reviews.map(r => ({
-    '@type': 'Review',
-    reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-    author: { '@type': 'Person', name: r.name },
-    reviewBody: r.quote,
-  })),
-};
+// No Review/AggregateRating schema here: these are Google reviews of this
+// business, which Google's review-snippet guidelines don't allow us to mark up.
 
 export default function ReviewsPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />
       <Nav />
       <main>
         {/* Page header */}
@@ -76,7 +47,9 @@ export default function ReviewsPage() {
             </h1>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <span style={{ color: '#F5C518', fontSize: '1.4rem', letterSpacing: '3px' }}>★★★★★</span>
-              <span style={{ color: 'rgba(255,255,255,0.5)', fontSize: '1rem' }}>5.0 · Verified Google Reviews</span>
+              <a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255,255,255,0.75)', fontSize: '1rem', textDecoration: 'underline' }}>
+                {GOOGLE_RATING} · {GOOGLE_REVIEW_COUNT} Google reviews
+              </a>
             </div>
           </div>
           <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: '3px', background: 'linear-gradient(to right,#C8202A 0%,#1A52BE 50%,#C8202A 100%)' }} />
@@ -104,7 +77,7 @@ export default function ReviewsPage() {
                   <div style={{ borderTop: '1px solid #e8eaf0', paddingTop: '20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                     <div>
                       <div style={{ color: '#102a6b', fontWeight: 700, fontSize: '0.9rem' }}>{r.name}</div>
-                      <div style={{ color: '#9b9eb0', fontSize: '0.78rem', marginTop: '3px' }}>{r.location}</div>
+                      <div style={{ color: '#9b9eb0', fontSize: '0.78rem', marginTop: '3px' }}>Google review</div>
                     </div>
                     <span style={{ color: '#F5C518', fontSize: '0.85rem' }}>★★★★★</span>
                   </div>
@@ -114,6 +87,11 @@ export default function ReviewsPage() {
 
             {/* Google CTA */}
             <ScrollReveal style={{ textAlign: 'center', paddingTop: '64px' }}>
+              <p style={{ marginBottom: '16px' }}>
+                <a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener noreferrer" style={{ color: '#1A52BE', fontWeight: 700, fontSize: '0.95rem' }}>
+                  Read all {GOOGLE_REVIEW_COUNT} reviews on Google →
+                </a>
+              </p>
               <p style={{ color: '#9b9eb0', fontSize: '0.9rem', marginBottom: '20px' }}>
                 {GOOGLE_REVIEW_URL
                   ? 'Happy with our work? Leave us a review on Google.'
