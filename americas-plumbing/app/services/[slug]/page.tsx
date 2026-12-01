@@ -6,6 +6,8 @@ import { BUSINESS } from '@/app/data/business';
 import Nav from '@/app/components/Nav';
 import Footer from '@/app/components/Footer';
 import PageCTA from '@/app/components/PageCTA';
+import RelatedGuides from '@/app/components/RelatedGuides';
+import { postsForService } from '@/app/data/blog';
 
 export async function generateStaticParams() {
   return services.map(s => ({ slug: s.slug }));
@@ -472,6 +474,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             ))}
           </div>
         </section>
+
+        {/* ── Related blog guides (internal links to supporting posts) ── */}
+        <RelatedGuides posts={postsForService(service.slug)} heading={`${service.shortName} guides`} />
 
         {/* ── Related Services ── */}
         {relatedServices.length > 0 && (

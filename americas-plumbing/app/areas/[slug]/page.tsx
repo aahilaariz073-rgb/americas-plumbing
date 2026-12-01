@@ -6,6 +6,8 @@ import { BUSINESS } from '@/app/data/business';
 import Nav from '@/app/components/Nav';
 import Footer from '@/app/components/Footer';
 import PageCTA from '@/app/components/PageCTA';
+import RelatedGuides from '@/app/components/RelatedGuides';
+import { postsForCity } from '@/app/data/blog';
 
 export async function generateStaticParams() {
   return areas.map(a => ({ slug: a.slug }));
@@ -519,6 +521,9 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             </div>
           </section>
         )}
+
+        {/* ── Local blog guides (internal links to city-specific posts) ── */}
+        <RelatedGuides posts={postsForCity(area.city, 6)} heading={`Plumbing guides for ${area.city} homeowners`} />
 
         {/* ── Section 7: Dark CTA ── */}
         <section style={{ background: '#102a6b', padding: '60px 28px' }}>

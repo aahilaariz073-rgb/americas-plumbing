@@ -2887,6 +2887,632 @@ export const posts: BlogPost[] = [
       text: 'We’ll inspect your home, explain PEX vs. copper for your specific situation, and give you a firm, written quote. Free estimates across San Jacinto and Riverside County.',
     },
   },
+
+  {
+    slug: 'water-heater-repair-or-replace-san-jacinto',
+    title: 'Water Heater Repair or Replacement in San Jacinto? How to Decide',
+    metaTitle: 'Water Heater Repair or Replace? San Jacinto Plumber’s Guide',
+    metaDescription:
+      'Repair or replace your water heater? A San Jacinto plumber explains the age rule, the repairs worth doing, and the signs a tank is done. Call (949) 379-0082.',
+    excerpt:
+      'Most water heater problems in San Jacinto are fixable — but not all of them. Here’s the simple framework we use on every call to decide whether a repair is worth your money.',
+    date: '2026-09-08',
+    author: 'Joseph Romero',
+    category: 'Water Heaters',
+    readMins: 7,
+    heroImage: '/blog-water-heater-service.jpg',
+    heroAlt: 'Plumber inspecting a tank water heater in a San Jacinto, CA garage',
+    intent: 'BOFU',
+    primaryKeyword: 'water heater repair san jacinto',
+    keywords: [
+      'water heater repair san jacinto',
+      'water heater replacement san jacinto',
+      'repair or replace water heater',
+      'water heater repair hemet',
+      'how long do water heaters last',
+    ],
+    sections: [
+      {
+        paras: [
+          'When a water heater acts up, the first question every San Jacinto homeowner asks is the same: can it be fixed, or do I need a new one? The honest answer depends on three things — the age of the tank, what actually failed, and whether the tank itself is leaking.',
+          'We’ve been repairing and replacing water heaters across the San Jacinto Valley for more than 25 years. This is the same decision process we walk customers through on site, so you can make the call with real information instead of a sales pitch.',
+        ],
+      },
+      {
+        h2: 'Step 1: How old is the water heater?',
+        paras: [
+          'Look at the sticker on the side of the tank. The manufacture date is usually printed there or encoded in the first characters of the serial number. A standard tank water heater typically lasts around 8–12 years. In the San Jacinto Valley, hard water pushes many tanks toward the lower end of that range because mineral sediment builds up faster.',
+        ],
+        list: [
+          'Under 8 years old: almost always worth repairing',
+          '8–12 years old: repair if the fix is minor and the tank is sound',
+          'Over 12 years old: replacement usually makes more sense, even for a small repair',
+        ],
+      },
+      {
+        h2: 'Step 2: What failed? Repairs that are usually worth it',
+        paras: [
+          'Many water heater problems come from a part, not the tank. These parts are replaceable, and fixing them can buy you years of service:',
+        ],
+        list: [
+          'Gas units: thermocouple or flame sensor, pilot assembly, gas control valve, igniter',
+          'Electric units: heating elements, thermostats, a tripped high-limit switch',
+          'Both: a leaking drain valve, a failing temperature and pressure (T&P) relief valve, a worn anode rod',
+          'Sediment buildup that causes popping or rumbling — usually solved with a flush',
+        ],
+        link: { text: 'See our water heater repair service', href: '/services/water-heater-repair' },
+      },
+      {
+        h2: 'Step 3: Is the tank itself leaking?',
+        paras: [
+          'This is the deal-breaker. If water is coming from the tank body — a seam, the bottom, or rust streaks running down the jacket — the inner tank has corroded through. That can’t be patched. A tank that’s leaking from its body needs to be replaced, and the sooner the better: a slow drip can turn into a full rupture and a flooded garage or hallway.',
+          'Leaks from fittings, the drain valve, or the relief valve are different. Those are usually repairable.',
+        ],
+        link: { text: 'Water heater leaking? Find where it’s coming from', href: '/blog/water-heater-leaking-what-to-do' },
+      },
+      {
+        h2: 'Signs it’s time to replace, not repair',
+        list: [
+          'Rusty or discolored hot water (only from the hot side)',
+          'Water pooling under the tank with no leaking fitting',
+          'The unit is past 12 years and needs a significant part',
+          'You keep running out of hot water even after a flush',
+          'Repeated repairs in the last 1–2 years',
+        ],
+      },
+      {
+        h2: 'If you replace: what changes in San Jacinto',
+        paras: [
+          'A replacement isn’t just swapping a tank. In California, a new water heater must be seismically strapped, and depending on your home it may need an expansion tank, updated venting, or a new relief-valve discharge line to meet current code. A permit is typically required, and we handle it.',
+          'Replacement is also the moment to consider tankless or a higher-efficiency tank. We cover the trade-offs in our tankless vs. tank guide.',
+        ],
+        link: { text: 'Tankless vs. tank for a San Jacinto home', href: '/blog/tankless-vs-tank-water-heater-san-jacinto' },
+      },
+      {
+        h2: 'Our approach: repair first when it makes sense',
+        paras: [
+          'If a part replacement will get you several more good years, that’s what we recommend. If the tank is done, we’ll show you why — the rust, the leak, the date code — and give you a clear written price before any work starts.',
+        ],
+        link: { text: 'Water heater installation & replacement', href: '/services/water-heater' },
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does water heater repair cost in San Jacinto?',
+        a: 'It depends on the part. Replacing a thermocouple or heating element is usually a modest repair, while a gas control valve costs more. We diagnose first and give you a written price before any work begins.',
+      },
+      {
+        q: 'Is it worth repairing a 10-year-old water heater?',
+        a: 'Sometimes. If the tank isn’t leaking and the fix is a simple part, a repair can make sense. If the tank is leaking or the repair is expensive, replacement is usually the better investment at that age.',
+      },
+      {
+        q: 'Do you repair water heaters in Hemet too?',
+        a: 'Yes. We repair and replace water heaters across San Jacinto, Hemet, Valle Vista, Menifee, Winchester and Beaumont, with same-day service when available.',
+      },
+    ],
+    relatedServices: [
+      { label: 'Water Heater Repair', slug: 'water-heater-repair' },
+      { label: 'Water Heater Installation & Replacement', slug: 'water-heater' },
+      { label: 'Water Softener & Filtration', slug: 'water-softener' },
+    ],
+    cta: {
+      heading: 'Not sure whether to repair or replace?',
+      text: 'We’ll check your water heater, tell you honestly which option makes sense, and give you a firm price. Same-day service in San Jacinto and Hemet.',
+    },
+  },
+
+  {
+    slug: 'water-heater-installation-hemet',
+    title: 'Water Heater Installation in Hemet: Permits, Code Requirements & What to Expect',
+    metaTitle: 'Water Heater Installation in Hemet, CA | Permits & Code Guide',
+    metaDescription:
+      'Replacing a water heater in Hemet? Learn what California code requires — seismic straps, expansion tanks, venting, permits — and how installation day works.',
+    excerpt:
+      'A new water heater in Hemet has to meet California code, not just fit in the closet. Here’s what a proper installation includes and what to expect on installation day.',
+    date: '2026-09-15',
+    author: 'Joseph Romero',
+    category: 'Water Heaters',
+    readMins: 7,
+    heroImage: '/blog-water-heater.jpg',
+    heroAlt: 'New water heater installed with seismic straps in a Hemet, CA home',
+    intent: 'BOFU',
+    primaryKeyword: 'water heater installation hemet',
+    keywords: [
+      'water heater installation hemet',
+      'water heater replacement hemet ca',
+      'water heater permit riverside county',
+      'water heater earthquake straps california',
+      'expansion tank requirement california',
+    ],
+    sections: [
+      {
+        paras: [
+          'Hemet has a large share of homes built from the 1960s through the 1980s, and many of them still have water heater installations that predate today’s California code. When the old tank finally fails, the replacement has to be brought up to current requirements — and that’s where a quick swap can turn into a failed inspection or a safety problem.',
+          'Here’s what a code-compliant water heater installation in Hemet includes, and how we handle it from the first call to the final inspection.',
+        ],
+      },
+      {
+        h2: 'What California code requires on a new water heater',
+        list: [
+          'Seismic strapping: water heaters in California must be braced, anchored or strapped to resist falling or moving during an earthquake',
+          'Temperature and pressure (T&P) relief valve with a discharge line routed to an approved location',
+          'Expansion tank where the system is closed (for example, with a pressure regulator or check valve), so pressure from heating water has somewhere to go',
+          'Correct venting and combustion air for gas units, sized for the new heater',
+          'A gas shut-off valve and sediment trap on the gas supply',
+          'Elevation off the garage floor where the unit has an ignition source, per code',
+        ],
+      },
+      {
+        h2: 'Do you need a permit in Hemet?',
+        paras: [
+          'Replacing a water heater is generally permitted work in Hemet, San Jacinto and unincorporated Riverside County. A permit means an inspector verifies the strapping, venting and gas connection — which protects you, and it matters when you sell the home.',
+          'We pull the permit, schedule the inspection, and make sure the installation passes. If a contractor offers to skip the permit to save time, that’s a red flag.',
+        ],
+      },
+      {
+        h2: 'Mobile and manufactured homes in Hemet',
+        paras: [
+          'Hemet has many mobile home communities, and their water heaters are different: they often use mobile-home-rated units, may sit in an exterior compartment, and in many parks the permit and inspection run through the state Department of Housing and Community Development (HCD) rather than the city. We install water heaters in manufactured homes and know how to get them signed off.',
+        ],
+      },
+      {
+        h2: 'Tank, tankless or high-efficiency?',
+        paras: [
+          'Replacement is the right time to rethink the unit. A standard tank is the lowest upfront cost. Tankless gives endless hot water and saves space but needs gas line and venting checks — and regular descaling in our hard water. We’ll size the options to your household and your existing gas and venting.',
+        ],
+        link: { text: 'Tankless vs. tank water heaters compared', href: '/blog/tankless-vs-tank-water-heater-san-jacinto' },
+      },
+      {
+        h2: 'What installation day looks like',
+        list: [
+          'We shut off gas or power and water, then drain and remove the old tank',
+          'Set the new unit, connect water lines, gas or electrical, and venting',
+          'Install seismic straps, the T&P discharge line, and an expansion tank if required',
+          'Fill, purge air, light or power up, and test temperature and for leaks',
+          'Haul away the old unit and schedule the inspection',
+        ],
+      },
+      {
+        h2: 'How long it takes',
+        paras: [
+          'A straightforward like-for-like tank replacement is often done the same day. Conversions to tankless, relocations, or installations that need new venting or gas line upgrades take longer. We’ll tell you the timeline up front.',
+        ],
+        link: { text: 'See our water heater installation service', href: '/services/water-heater' },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can you install a water heater the same day in Hemet?',
+        a: 'Often, yes — especially for a like-for-like tank replacement when we have the unit available. Tankless conversions and installations needing new venting usually take longer.',
+      },
+      {
+        q: 'Are earthquake straps required for water heaters in California?',
+        a: 'Yes. California requires new and replacement water heaters to be braced, anchored or strapped to resist movement during an earthquake.',
+      },
+      {
+        q: 'Do I need an expansion tank?',
+        a: 'If your home has a closed plumbing system — common with a pressure regulator or backflow device — code generally requires an expansion tank. We check your system and include it when it’s required.',
+      },
+    ],
+    relatedServices: [
+      { label: 'Water Heater Installation & Replacement', slug: 'water-heater' },
+      { label: 'Water Heater Repair', slug: 'water-heater-repair' },
+      { label: 'Gas Line Repair & Installation', slug: 'gas-line' },
+    ],
+    cta: {
+      heading: 'Need a new water heater in Hemet?',
+      text: 'We install code-compliant water heaters, pull the permit, and haul away the old unit. Get a firm written price today.',
+    },
+  },
+
+  {
+    slug: 'no-hot-water-troubleshooting-san-jacinto-hemet',
+    title: 'No Hot Water? Gas and Electric Water Heater Troubleshooting for San Jacinto & Hemet Homes',
+    metaTitle: 'No Hot Water? Water Heater Troubleshooting | San Jacinto & Hemet',
+    metaDescription:
+      'No hot water in your San Jacinto or Hemet home? Safe checks for gas and electric water heaters, what each symptom means, and when to call a plumber.',
+    excerpt:
+      'Before you call anyone, there are a few safe checks that solve a surprising number of no-hot-water calls. Here’s what to look at on gas and electric water heaters.',
+    date: '2026-10-05',
+    author: 'Joseph Romero',
+    category: 'Water Heaters',
+    readMins: 6,
+    heroImage: '/blog-water-heater.jpg',
+    heroAlt: 'Homeowner checking a gas water heater pilot in San Jacinto, CA',
+    intent: 'Informational',
+    primaryKeyword: 'no hot water water heater',
+    keywords: [
+      'no hot water san jacinto',
+      'water heater not working hemet',
+      'gas water heater pilot light out',
+      'electric water heater no hot water',
+      'water heater repair near me',
+    ],
+    sections: [
+      {
+        paras: [
+          'No hot water is one of the most common calls we get in San Jacinto and Hemet. Sometimes it’s a failed part that needs a plumber. But a fair number of times it’s something you can check safely in a few minutes. Here’s how to narrow it down.',
+          'Safety first: if you smell gas, don’t touch anything electrical, leave the house, and call SoCalGas or 911 from outside.',
+        ],
+      },
+      {
+        h2: 'Gas water heaters: what to check',
+        list: [
+          'Is the gas on? Check that other gas appliances work and the gas valve on the supply line is parallel to the pipe (open)',
+          'Look through the sight window: is the pilot or burner lit? Many units have lighting instructions on the label',
+          'If the pilot lights but won’t stay lit, the thermocouple or flame sensor is often the cause — a common, affordable repair',
+          'Newer units with electronic ignition may show a blinking status light; the blink pattern is listed on the label and tells you the fault',
+        ],
+      },
+      {
+        h2: 'Electric water heaters: what to check',
+        list: [
+          'Check the breaker. Water heaters use a double breaker; if it tripped, reset it once',
+          'If it trips again, stop — that points to a shorted element or wiring problem',
+          'Many units have a red high-limit reset button behind the upper access panel. If it has tripped, it can be reset, but a repeat trip means a thermostat or element is failing',
+          'Lukewarm water that runs out fast usually means one of the two elements has failed',
+        ],
+      },
+      {
+        h2: 'Not enough hot water (but some)',
+        paras: [
+          'If you get some hot water but it runs out quickly, sediment is a likely cause in our area. San Jacinto Valley water is hard, and minerals settle in the bottom of the tank, taking up space and insulating the water from the burner. A flush can help on a younger tank. On an older tank, it’s often a sign the unit is nearing the end.',
+          'A broken dip tube, a thermostat set too low, or an undersized heater for a growing household can cause the same symptom.',
+        ],
+        link: { text: 'Why water heaters make noise in hard water', href: '/blog/water-heater-making-noise-hard-water-san-jacinto' },
+      },
+      {
+        h2: 'When to stop and call a plumber',
+        list: [
+          'You smell gas or see scorch marks near the burner',
+          'The pilot won’t stay lit after relighting',
+          'The breaker or high-limit switch trips again',
+          'Water is leaking from the tank or relief valve',
+          'The relief valve is discharging hot water',
+          'The tank is more than 10–12 years old',
+        ],
+        link: { text: 'Same-day water heater repair', href: '/services/water-heater-repair' },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Why does my water heater pilot keep going out?',
+        a: 'The most common cause is a worn thermocouple or flame sensor. A dirty pilot, a draft, or a gas control valve problem can also cause it. A plumber can test and replace the faulty part.',
+      },
+      {
+        q: 'How long should I wait for hot water after relighting?',
+        a: 'A standard tank takes roughly 30–60 minutes to reheat fully after it’s relit, depending on its size and burner.',
+      },
+      {
+        q: 'Do you offer emergency water heater service in San Jacinto and Hemet?',
+        a: 'Yes. We answer 24/7 and offer same-day water heater repair across the San Jacinto Valley when available.',
+      },
+    ],
+    relatedServices: [
+      { label: 'Water Heater Repair', slug: 'water-heater-repair' },
+      { label: 'Water Heater Installation & Replacement', slug: 'water-heater' },
+      { label: 'Emergency Plumbing', slug: 'emergency-plumbing' },
+    ],
+    cta: {
+      heading: 'Still no hot water?',
+      text: 'Call a licensed local plumber. We diagnose gas and electric water heaters same day across San Jacinto and Hemet, with a firm price before any work.',
+    },
+  },
+
+  {
+    slug: 'water-heater-leaking-what-to-do',
+    title: 'Water Heater Leaking? Where It’s Coming From and What to Do Right Now',
+    metaTitle: 'Water Heater Leaking? What to Do Now | San Jacinto & Hemet Plumber',
+    metaDescription:
+      'Water heater leaking from the bottom, top or relief valve? How to shut it off safely, find the source, and know if it can be repaired. San Jacinto & Hemet.',
+    excerpt:
+      'A leaking water heater can be a loose fitting — or a tank about to fail. Here’s how to shut it down safely and figure out which one you’re dealing with.',
+    date: '2026-10-12',
+    author: 'Joseph Romero',
+    category: 'Water Heaters',
+    readMins: 6,
+    heroImage: '/blog-water-heater-service.jpg',
+    heroAlt: 'Water pooling under a leaking water heater in a Hemet, CA home',
+    intent: 'BOFU',
+    primaryKeyword: 'water heater leaking',
+    keywords: [
+      'water heater leaking from bottom',
+      'water heater leaking san jacinto',
+      'water heater relief valve leaking',
+      'water heater leaking hemet',
+      'what to do if water heater is leaking',
+    ],
+    sections: [
+      {
+        paras: [
+          'Finding water around your water heater is stressful, but the location of the leak tells you a lot. Some leaks are a simple fitting. Others mean the tank has corroded through and needs to be replaced. Either way, the first steps are the same.',
+        ],
+      },
+      {
+        h2: 'Do this first',
+        list: [
+          'Turn off the power: switch off the breaker (electric) or turn the gas control to OFF or PILOT (gas)',
+          'Shut off the cold water supply valve on the pipe going into the top of the heater',
+          'If water is spreading, open a hot water faucet to relieve pressure and move valuables away',
+          'Don’t touch the relief valve lever if the water is very hot',
+        ],
+        link: { text: 'How to find your main water shut-off', href: '/blog/how-to-find-main-water-shut-off-valve' },
+      },
+      {
+        h2: 'Where is the water coming from?',
+        list: [
+          'Top of the tank (pipe connections): loose or corroded fittings or a worn dielectric nipple — usually repairable',
+          'Relief (T&P) valve or its discharge pipe: excess pressure or temperature, or a worn valve — repairable, but the cause needs checking',
+          'Drain valve near the bottom: a worn or loose valve — usually repairable',
+          'Bottom of the tank or from under the jacket: the inner tank has likely rusted through — replacement needed',
+          'Condensation on a gas unit: drips that stop once the tank is hot are often normal condensation, not a leak',
+        ],
+      },
+      {
+        h2: 'Why a leaking relief valve matters',
+        paras: [
+          'The temperature and pressure relief valve is a safety device. If it’s discharging, it may be doing its job because pressure or temperature in the tank is too high — from a failed thermostat, a missing expansion tank, or high street pressure. Replacing the valve without finding the cause just hides the problem. We test the pressure and the thermostat before we replace anything.',
+        ],
+      },
+      {
+        h2: 'When the tank is leaking',
+        paras: [
+          'A tank leak won’t get better and can turn into a sudden rupture. In the San Jacinto Valley, hard water speeds up the corrosion that causes these failures, especially in tanks past 10 years. If the tank body is leaking, plan on a replacement — and keep the water off until then.',
+        ],
+        link: { text: 'Water heater installation in Hemet: what code requires', href: '/blog/water-heater-installation-hemet' },
+      },
+      {
+        h2: 'Prevent the next leak',
+        list: [
+          'Flush the tank yearly in our hard water',
+          'Check the anode rod every few years',
+          'Install an expansion tank if your system is closed',
+          'Consider a water softener to slow scale and corrosion',
+          'Put a drain pan under heaters inside the home',
+        ],
+        link: { text: 'Is a water softener worth it in San Jacinto?', href: '/blog/is-a-water-softener-worth-it-san-jacinto' },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is a leaking water heater an emergency?',
+        a: 'A leak from the tank body or a heavy relief-valve discharge should be treated as urgent: shut off power or gas and the cold water supply, then call a plumber. Small drips from fittings are less urgent but should be fixed soon.',
+      },
+      {
+        q: 'Can a leaking water heater be repaired?',
+        a: 'Leaks from fittings, the drain valve or the relief valve are usually repairable. A leak from the tank itself can’t be repaired; the heater has to be replaced.',
+      },
+      {
+        q: 'Do you handle leaking water heaters in Hemet and San Jacinto?',
+        a: 'Yes. We answer 24/7 and serve San Jacinto, Hemet, Valle Vista, Menifee and the surrounding valley.',
+      },
+    ],
+    relatedServices: [
+      { label: 'Water Heater Repair', slug: 'water-heater-repair' },
+      { label: 'Water Heater Installation & Replacement', slug: 'water-heater' },
+      { label: 'Emergency Plumbing', slug: 'emergency-plumbing' },
+    ],
+    cta: {
+      heading: 'Water heater leaking right now?',
+      text: 'Shut off the water and power, then call us. We’ll find the source and tell you honestly whether it’s a repair or a replacement.',
+    },
+  },
+
+  {
+    slug: 'how-to-choose-a-plumber-san-jacinto',
+    title: 'How to Choose a Plumber in San Jacinto: 8 Questions to Ask Before You Hire',
+    metaTitle: 'How to Choose a Plumber in San Jacinto, CA | 8 Questions to Ask',
+    metaDescription:
+      'Hiring a plumber in San Jacinto? Ask these 8 questions about licensing, pricing, permits and warranties before anyone starts work. From a local C-36 plumber.',
+    excerpt:
+      'The cheapest quote isn’t always the cheapest job. These eight questions separate a licensed, accountable San Jacinto plumber from someone you’ll be calling back.',
+    date: '2026-11-19',
+    author: 'Joseph Romero',
+    category: 'Homeowner Guides',
+    readMins: 6,
+    heroImage: '/reliable-plumbing.webp',
+    heroAlt: 'Licensed plumber meeting a homeowner in San Jacinto, CA',
+    intent: 'Commercial',
+    primaryKeyword: 'plumber san jacinto',
+    keywords: [
+      'plumber san jacinto',
+      'plumber in san jacinto ca',
+      'best plumber san jacinto',
+      'licensed plumber san jacinto',
+      'how to choose a plumber',
+    ],
+    sections: [
+      {
+        paras: [
+          'Most people search for a plumber in San Jacinto when something is already going wrong, so it’s easy to call the first number you see. A few quick questions on the phone can save you from an unlicensed job, a surprise bill, or a repair that fails in six months.',
+          'Here are the eight questions we’d ask if we were hiring a plumber for our own home.',
+        ],
+      },
+      {
+        h2: '1. Are you licensed with the CSLB?',
+        paras: [
+          'In California, plumbing contractors are licensed by the Contractors State License Board (CSLB), and the plumbing classification is C-36. Ask for the license number and look it up on the CSLB website. It shows whether the license is active, the bond, and workers’ compensation status. America’s Plumbing is licensed C-36 #0784091.',
+        ],
+      },
+      {
+        h2: '2. Are you local?',
+        paras: [
+          'A plumber based in the San Jacinto Valley gets to you faster, knows local permits, and understands our hard water and older housing stock. Many “local” listings are call centers that sell your request to whoever is available.',
+        ],
+      },
+      {
+        h2: '3. How do you price the job?',
+        paras: [
+          'Ask whether you’ll get a firm price before work starts. Flat, written pricing protects you. Open-ended hourly work with no estimate is where bills balloon.',
+        ],
+        link: { text: 'How much does a plumber cost in Riverside County?', href: '/blog/how-much-does-a-plumber-cost-riverside-county' },
+      },
+      {
+        h2: '4. Will you pull a permit?',
+        paras: [
+          'Water heater replacements, repipes, gas lines and sewer replacements usually need a permit. A plumber who offers to skip it is cutting a corner that can cost you at resale or in a failed insurance claim.',
+        ],
+      },
+      {
+        h2: '5. Who will actually do the work?',
+        paras: [
+          'With a small, owner-operated company, the person who quotes the job is often the one who does it. With larger companies, ask whether the technician is an employee or a subcontractor.',
+        ],
+      },
+      {
+        h2: '6. Do you warranty your work?',
+        paras: [
+          'Ask what’s covered and for how long — labor and parts are often separate. Get it in writing.',
+        ],
+      },
+      {
+        h2: '7. Can I see real reviews?',
+        paras: [
+          'Look at Google reviews, not just testimonials on a website. Check how recent they are, whether they mention specific jobs, and how the business responds to them.',
+        ],
+        link: { text: 'Read our real customer reviews', href: '/reviews' },
+      },
+      {
+        h2: '8. Do you handle emergencies?',
+        paras: [
+          'Pipes don’t burst on a schedule. Ask whether the plumber answers after hours and whether there’s an after-hours rate.',
+        ],
+        link: { text: '24/7 emergency plumbing in San Jacinto', href: '/services/emergency-plumbing' },
+      },
+      {
+        h2: 'Why San Jacinto homeowners call America’s Plumbing',
+        paras: [
+          'We’re a licensed, veteran-owned plumbing contractor serving the San Jacinto Valley for more than 25 years. Joe Romero does the work himself, gives a clear price before starting, and many of our customers have called us for 20 years.',
+        ],
+        link: { text: 'Plumber in San Jacinto, CA', href: '/areas/san-jacinto' },
+      },
+    ],
+    faqs: [
+      {
+        q: 'How do I check a plumber’s license in California?',
+        a: 'Use the license lookup on the Contractors State License Board (CSLB) website. Enter the license number or business name to see the license status, classification, bond and workers’ compensation information.',
+      },
+      {
+        q: 'What license does a plumber need in California?',
+        a: 'Plumbing contractors are licensed by the CSLB under the C-36 Plumbing Contractor classification.',
+      },
+      {
+        q: 'Is America’s Plumbing open 24/7?',
+        a: 'Yes. We answer 24 hours a day, 7 days a week, for plumbing emergencies across San Jacinto, Hemet and the surrounding valley.',
+      },
+    ],
+    relatedServices: [
+      { label: 'Emergency Plumbing', slug: 'emergency-plumbing' },
+      { label: 'Leak Detection & Repair', slug: 'leak-detection' },
+      { label: 'Water Heater Repair', slug: 'water-heater-repair' },
+    ],
+    cta: {
+      heading: 'Looking for a plumber in San Jacinto?',
+      text: 'Licensed C-36 #0784091, veteran-owned, 25+ years in the valley. Call for a firm price before any work starts.',
+    },
+  },
+
+  {
+    slug: 'hiring-a-plumber-in-hemet-guide',
+    title: 'Hiring a Plumber in Hemet: A Local Guide for Older Homes, Mobile Homes & 55+ Communities',
+    metaTitle: 'Plumber in Hemet, CA: A Local Hiring Guide | America’s Plumbing',
+    metaDescription:
+      'Need a plumber in Hemet? What to know about older homes, mobile homes and 55+ communities, common Hemet plumbing problems, and how to hire the right plumber.',
+    excerpt:
+      'Hemet’s housing is unique — older slab homes, mobile home parks and large 55+ communities. Here’s what that means for your plumbing and how to pick the right plumber.',
+    date: '2026-11-24',
+    author: 'Joseph Romero',
+    category: 'Homeowner Guides',
+    readMins: 7,
+    heroImage: '/plumb.jpg',
+    heroAlt: 'Plumber working on a home plumbing repair in Hemet, CA',
+    intent: 'Commercial',
+    primaryKeyword: 'plumber hemet',
+    keywords: [
+      'plumber hemet',
+      'plumber in hemet ca',
+      'mobile home plumber hemet',
+      'emergency plumber hemet',
+      'plumbing repair hemet',
+    ],
+    sections: [
+      {
+        paras: [
+          'Hemet isn’t a typical Southern California city when it comes to plumbing. It has a large stock of homes built between the 1960s and 1980s, many mobile and manufactured home communities, and some of the largest 55+ neighborhoods in Riverside County. Each comes with its own common problems — and the right plumber should know them.',
+        ],
+      },
+      {
+        h2: 'Common plumbing problems in Hemet homes',
+        list: [
+          'Slab leaks in older homes, where copper lines run under the concrete foundation',
+          'Pinhole leaks and scale buildup from the valley’s hard water',
+          'Aging cast-iron and clay sewer lines, often with root intrusion',
+          'Water heaters wearing out early from sediment',
+          'Low water pressure from corroded galvanized pipe in the oldest homes',
+        ],
+        link: { text: 'Slab leak warning signs', href: '/blog/slab-leak-warning-signs-san-jacinto-homeowners' },
+      },
+      {
+        h2: 'Mobile and manufactured homes',
+        paras: [
+          'Plumbing in manufactured homes is different: supply lines run under the floor and are exposed underneath, some older homes have polybutylene pipe, fittings are often different, and water heaters may need mobile-home-rated units. In many parks, permits and inspections go through the state Department of Housing and Community Development (HCD) instead of the city.',
+          'Ask any plumber you call whether they regularly work on manufactured homes. We do.',
+        ],
+      },
+      {
+        h2: '55+ communities and seniors living alone',
+        paras: [
+          'For many Hemet residents, the most important thing is trust: a licensed plumber who explains the problem clearly, gives a fixed price, and doesn’t push work you don’t need. Ask for a written estimate and don’t feel pressured to decide on the spot for anything that isn’t an emergency.',
+        ],
+      },
+      {
+        h2: 'What to ask before you hire',
+        list: [
+          'Your California CSLB license number (C-36 for plumbers)?',
+          'Will I get a firm price before work starts?',
+          'Will you pull a permit if one is needed?',
+          'Do you work on mobile homes?',
+          'Do you answer emergency calls after hours?',
+        ],
+        link: { text: '8 questions to ask before you hire a plumber', href: '/blog/how-to-choose-a-plumber-san-jacinto' },
+      },
+      {
+        h2: 'Plumbing services we provide in Hemet',
+        list: [
+          'Water heater repair and installation',
+          'Slab leak detection and repair',
+          'Whole-home repiping',
+          'Drain cleaning and sewer camera inspection',
+          'Gas line repair and installation',
+          '24/7 emergency plumbing',
+        ],
+        link: { text: 'Plumber in Hemet, CA', href: '/areas/hemet' },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Do you serve all of Hemet?',
+        a: 'Yes, including East and West Hemet, Valle Vista, and the 55+ and mobile home communities throughout the area.',
+      },
+      {
+        q: 'Do you work on mobile homes in Hemet?',
+        a: 'Yes. We repair supply lines, drains, and water heaters in mobile and manufactured homes, and we know how permits work in parks.',
+      },
+      {
+        q: 'How fast can a plumber get to me in Hemet?',
+        a: 'We’re based in neighboring San Jacinto, so we can often provide same-day service in Hemet, and we answer emergency calls 24/7.',
+      },
+    ],
+    relatedServices: [
+      { label: 'Emergency Plumbing', slug: 'emergency-plumbing' },
+      { label: 'Slab Leak Repair', slug: 'slab-leak-repair' },
+      { label: 'Water Heater Installation & Replacement', slug: 'water-heater' },
+    ],
+    cta: {
+      heading: 'Need a plumber in Hemet?',
+      text: 'Licensed, veteran-owned and based next door in San Jacinto. Same-day service and a firm written price before we start.',
+    },
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
@@ -2905,4 +3531,29 @@ export function isPublished(post: BlogPost, now: Date = new Date()): boolean {
 // Published posts, newest first.
 export function publishedPostsByDate(): BlogPost[] {
   return posts.filter(p => isPublished(p)).sort((a, b) => (a.date < b.date ? 1 : -1));
+}
+
+// Published posts that support a given service page (via relatedServices),
+// newest first. Used for the "Related guides" links on service pages.
+export function postsForService(serviceSlug: string, limit = 4): BlogPost[] {
+  // Posts where this is the primary related service rank first, then newest.
+  const rank = (p: BlogPost) => p.relatedServices.findIndex(s => s.slug === serviceSlug);
+  return publishedPostsByDate()
+    .filter(p => rank(p) !== -1)
+    .sort((a, b) => rank(a) - rank(b))
+    .slice(0, limit);
+}
+
+// Published posts written for a given city (named in the title, slug or
+// keywords), newest first. Used for the "Local guides" links on city pages.
+export function postsForCity(city: string, limit = 4): BlogPost[] {
+  const name = city.toLowerCase();
+  const slugPart = name.replace(/\s+/g, '-');
+  return publishedPostsByDate()
+    .filter(p =>
+      p.title.toLowerCase().includes(name) ||
+      p.slug.includes(slugPart) ||
+      p.keywords.some(k => k.toLowerCase().includes(name)),
+    )
+    .slice(0, limit);
 }
